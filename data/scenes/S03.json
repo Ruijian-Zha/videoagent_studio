@@ -1,0 +1,23 @@
+{
+  "id": "S03",
+  "act": "PROLOGUE",
+  "title": "Sleeping Quarters — Rooftop Comet",
+  "status": "in_progress",
+  "script_raw": "CUT TO: INT. MOCTEZUMA'S SLEEPING QUARTERS — LATER\n\nMoctezuma lies awake on a reed mat, staring at the ceiling. His wife LADY TECUTLI sleeps beside him.\n\nHe rises, wraps himself in a cloak, and climbs stone stairs to the rooftop.\n\nEXT. TEMPLE ROOFTOP — CONTINUOUS\n\nThe city spreads below, silver under moonlight. Canals reflect the stars.\n\nMoctezuma looks up. A COMET streaks across the sky — brilliant, terrible.\n\nMOCTEZUMA\n(whispered)\nCe Acatl...\n\nHis hands tremble.",
+  "prompt": {
+    "active": "v1",
+    "versions": {
+      "v1": {
+        "text": "CUT TO: INT. @image1 lies awake in sleeping quarters. He rises, wraps in a cloak. EXT. Rooftop — the Aztec city below, silver moonlight. @image1 looks up at a brilliant comet. @image2 is visible nearby. @image3 — a knotted reed bundle sits on a stone ledge. Cinematic, anamorphic.",
+        "created_at": "2026-02-14T00:00:00Z"
+      }
+    }
+  },
+  "asset_bindings": [
+    { "token": "@image1", "asset_id": "moctezuma" },
+    { "token": "@image2", "asset_id": "python" },
+    { "token": "@image3", "asset_id": "bundle" }
+  ],
+  "depends_on": { "mode": "scene", "scene_id": "S02" },
+  "cover_thumbnail": "/media/thumbs/S03.jpg"
+}

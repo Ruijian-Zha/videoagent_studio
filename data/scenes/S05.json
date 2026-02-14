@@ -1,0 +1,21 @@
+{
+  "id": "S05",
+  "act": "ACT_1_CUBA",
+  "title": "Fleet Assembly at Trinidad",
+  "status": "queued",
+  "script_raw": "EXT. HARBOR OF TRINIDAD, CUBA — DAWN\n\nEleven ships at anchor. Soldiers, horses, dogs, and supplies are loaded aboard.\n\nCortes moves among the men, inspecting weapons, checking provisions.\n\nCORTES\nEvery man carries his own weight.\nNo exceptions.\n\nA grizzled CAPTAIN approaches.\n\nCAPTAIN\nVelázquez's men are asking questions.\nThey say he may revoke the charter.\n\nCORTES\n(without pausing)\nThen we sail tonight.\n\nThe Captain nods and moves off. Cortes looks out at the horizon — west, toward the unknown.",
+  "prompt": {
+    "active": "v1",
+    "versions": {
+      "v1": {
+        "text": "Dawn harbor scene. Eleven 16th-century Spanish ships at anchor. @image1 inspects soldiers and supplies on the dock. Horses, dogs, crates. Golden dawn light. Wide cinematic shot, epic scale. Period-accurate costumes and vessels.",
+        "created_at": "2026-02-13T15:00:00Z"
+      }
+    }
+  },
+  "asset_bindings": [
+    { "token": "@image1", "asset_id": "papa" }
+  ],
+  "depends_on": { "mode": "video", "scene_id": "S04", "video_id": "S04_out_v1" },
+  "cover_thumbnail": "/media/thumbs/S05.jpg"
+}

@@ -1,0 +1,8 @@
+{
+  "title": "CORTES",
+  "acts": [
+    { "id": "PROLOGUE", "label": "PROLOGUE" },
+    { "id": "ACT_1_CUBA", "label": "ACT I — CUBA" }
+  ],
+  "scene_order": ["S01", "S02", "S03", "S04", "S05"]
+}

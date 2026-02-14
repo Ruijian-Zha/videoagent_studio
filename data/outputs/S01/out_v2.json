@@ -1,0 +1,11 @@
+{
+  "id": "S01_out_v2",
+  "scene_id": "S01",
+  "status": "done",
+  "duration_sec": 15,
+  "seed": "83017",
+  "video": "/media/videos/S01_out_v2.mp4",
+  "thumbnail": "/media/thumbs/S01_out_v2.jpg",
+  "depends_on_video_id": null,
+  "notes": "Revised — better moonlight, improved camera track"
+}

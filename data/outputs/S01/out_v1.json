@@ -1,0 +1,11 @@
+{
+  "id": "S01_out_v1",
+  "scene_id": "S01",
+  "status": "done",
+  "duration_sec": 12,
+  "seed": "48291",
+  "video": "/media/videos/S01_out_v1.mp4",
+  "thumbnail": "/media/thumbs/S01_out_v1.jpg",
+  "depends_on_video_id": null,
+  "notes": "First pass — good motion, needs color grading"
+}

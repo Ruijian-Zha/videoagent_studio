@@ -1,0 +1,7 @@
+[
+  { "id": "runner", "type": "character", "name": "Runner", "thumb": "/media/assets/runner.jpg" },
+  { "id": "papa", "type": "character", "name": "Papa / Cortes", "thumb": "/media/assets/papa.jpg" },
+  { "id": "moctezuma", "type": "character", "name": "Moctezuma", "thumb": "/media/assets/moctezuma.jpg" },
+  { "id": "bundle", "type": "prop", "name": "Reed Bundle", "thumb": "/media/assets/bundle.jpg" },
+  { "id": "python", "type": "prop", "name": "Python", "thumb": "/media/assets/python.jpg" }
+]

@@ -1,0 +1,11 @@
+{
+  "id": "S03_out_v1",
+  "scene_id": "S03",
+  "status": "rendering",
+  "duration_sec": 20,
+  "seed": "12345",
+  "video": "/media/videos/S03_out_v1.mp4",
+  "thumbnail": "/media/thumbs/S03_out_v1.jpg",
+  "depends_on_video_id": "S02_out_v1",
+  "notes": ""
+}

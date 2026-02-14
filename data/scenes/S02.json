@@ -1,0 +1,23 @@
+{
+  "id": "S02",
+  "act": "PROLOGUE",
+  "title": "Moctezuma Receives the Message",
+  "status": "done",
+  "script_raw": "INT. MOCTEZUMA'S THRONE ROOM — NIGHT\n\nVast and dim. Copal smoke drifts between obsidian columns. MOCTEZUMA II sits on a jaguar-skin throne, adorned in turquoise and gold.\n\nThe Runner enters, prostrate. A PRIEST takes the bundle, unties it, reads the knotted cords.\n\nPRIEST\n(translating)\nStrange vessels on the Eastern sea.\nMen with skin like maize dough.\nThey carry thunder.\n\nMoctezuma's face is unreadable. He raises a hand.\n\nMOCTEZUMA\nBring me the codex of Quetzalcoatl.\n\nA servant scurries away. Moctezuma stares into the smoke.",
+  "prompt": {
+    "active": "v1",
+    "versions": {
+      "v1": {
+        "text": "Interior of a grand Aztec throne room at night. @image1 sits on a jaguar-skin throne, adorned in turquoise and gold. Copal smoke drifts between obsidian columns. A @image2 kneels prostrate before him, presenting a knotted @image3. Dim firelight. Cinematic, dramatic lighting.",
+        "created_at": "2026-02-11T09:00:00Z"
+      }
+    }
+  },
+  "asset_bindings": [
+    { "token": "@image1", "asset_id": "moctezuma" },
+    { "token": "@image2", "asset_id": "runner" },
+    { "token": "@image3", "asset_id": "bundle" }
+  ],
+  "depends_on": { "mode": "scene", "scene_id": "S01" },
+  "cover_thumbnail": "/media/thumbs/S02.jpg"
+}

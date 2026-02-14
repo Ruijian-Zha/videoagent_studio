@@ -1,0 +1,11 @@
+{
+  "id": "S02_out_v1",
+  "scene_id": "S02",
+  "status": "done",
+  "duration_sec": 18,
+  "seed": "55102",
+  "video": "/media/videos/S02_out_v1.mp4",
+  "thumbnail": "/media/thumbs/S02_out_v1.jpg",
+  "depends_on_video_id": "S01_out_v2",
+  "notes": "Throne room atmosphere good, smoke effects need work"
+}

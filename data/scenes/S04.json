@@ -1,0 +1,21 @@
+{
+  "id": "S04",
+  "act": "ACT_1_CUBA",
+  "title": "Cortes in Santiago de Cuba",
+  "status": "queued",
+  "script_raw": "EXT. PORT OF SANTIAGO DE CUBA — DAY\n\nHeat haze over a colonial harbor. Spanish galleons bob at anchor. Dockworkers haul cargo.\n\nHERNAN CORTES (33), lean and sharp-eyed, watches from a balcony above the port. He wears modest clothes — not yet the conqueror.\n\nA MESSENGER arrives, breathless.\n\nMESSENGER\nDon Hernán — Governor Velázquez\nhas signed the commission.\nYou sail for Yucatán.\n\nCortes smiles — not warmth, but calculation.\n\nCORTES\nPrepare the ships. All of them.",
+  "prompt": {
+    "active": "v1",
+    "versions": {
+      "v1": {
+        "text": "Exterior, colonial Caribbean port. @image1 — a lean Spanish man — watches from a balcony. Heat haze, galleons at anchor, dockworkers below. Bright tropical daylight. 16th century setting. Cinematic wide shot, period costumes.",
+        "created_at": "2026-02-13T11:00:00Z"
+      }
+    }
+  },
+  "asset_bindings": [
+    { "token": "@image1", "asset_id": "papa" }
+  ],
+  "depends_on": { "mode": "none" },
+  "cover_thumbnail": "/media/thumbs/S04.jpg"
+}
